@@ -22,11 +22,12 @@ Antes da tecnologia, trabalhei 2 anos como pizzaiolo, onde aprendi a entregar co
 
 | Projeto | O que faz | Stack |
 |---|---|---|
+| [**Gestão de Biblioteca**](https://github.com/kauan-amorimdev/gestao-biblioteca-jdbc) | Empréstimos, multas e relatórios com SQL escrito à mão e transações | Java · JDBC · PostgreSQL |
+| [**HabitFlow**](https://github.com/kauan-amorimdev/HabitFlow) | App web de hábitos de saúde com histórico e ofensiva | JavaScript · HTML · CSS |
+
 <!-- projeto:agenda-servicos-api | [**Agenda de Serviços API**](https://github.com/kauan-amorimdev/agenda-servicos-api) | API de agendamento para barbearias e salões que impede conflito de horário, com login JWT e relatório de faturamento | Spring Boot · PostgreSQL · JWT · Flyway · Docker | -->
 <!-- projeto:feira-sertao | [**Feira Sertão**](https://github.com/kauan-amorimdev/feira-sertao) | Vitrine online e controle de estoque para feirantes de Cajazeiras, com painel e relatório de vendas | Spring Boot · Thymeleaf · PostgreSQL | -->
 <!-- projeto:controle-financeiro | [**Controle Financeiro**](https://github.com/kauan-amorimdev/controle-financeiro) | Receitas e despesas com gráficos mensais; cada usuário só acessa os próprios dados | Spring Boot · JWT · JavaScript · Chart.js | -->
-| [**Gestão de Biblioteca**](https://github.com/kauan-amorimdev/gestao-biblioteca-jdbc) | Empréstimos, multas e relatórios com SQL escrito à mão e transações | Java · JDBC · PostgreSQL |
-| [**HabitFlow**](https://github.com/kauan-amorimdev/HabitFlow) | App web de hábitos de saúde com histórico e ofensiva | JavaScript · HTML · CSS |
 
 ### Estudando agora
 
