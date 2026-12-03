@@ -1,10 +1,10 @@
-## Olá, eu sou o Kauan 👋
+## Kauan Amorim Cordeiro
 
 Estudante de **Análise e Desenvolvimento de Sistemas no IFPB** (campus Cajazeiras-PB), 3º período.
-Desenvolvo **back-end com Java e Spring Boot** e gosto de transformar problemas reais da minha cidade em sistemas.
-Antes da tecnologia, trabalhei 2 anos como pizzaiolo, onde aprendi a entregar com qualidade sob pressão.
+Estudo e desenvolvo **back-end com Java, Spring Boot e PostgreSQL**. Alguns dos meus projetos partem de problemas daqui da região, como a feira e os pequenos comércios.
+Antes de entrar na área, trabalhei 2 anos como pizzaiolo.
 
-🎯 **Procurando estágio em desenvolvimento back-end**, presencial em Cajazeiras e região ou remoto.
+**Procurando estágio em desenvolvimento back-end** (presencial em Cajazeiras e região, ou remoto).
 
 ### Tecnologias
 
@@ -29,10 +29,6 @@ Antes da tecnologia, trabalhei 2 anos como pizzaiolo, onde aprendi a entregar co
 <!-- projeto:feira-sertao | [**Feira Sertão**](https://github.com/kauan-amorimdev/feira-sertao) | Vitrine online e controle de estoque para feirantes de Cajazeiras, com painel e relatório de vendas | Spring Boot · Thymeleaf · PostgreSQL | -->
 <!-- projeto:controle-financeiro | [**Controle Financeiro**](https://github.com/kauan-amorimdev/controle-financeiro) | Receitas e despesas com gráficos mensais; cada usuário só acessa os próprios dados | Spring Boot · JWT · JavaScript · Chart.js | -->
 
-### Estudando agora
+### No momento estou estudando
 
 Spring Security · testes de integração · SQL avançado · estruturas de dados
-
----
-
-📍 Cajazeiras, Paraíba
