@@ -2,6 +2,7 @@
 
 Estudante de **Análise e Desenvolvimento de Sistemas no IFPB** (campus Cajazeiras-PB), 3º período.
 Desenvolvo **back-end com Java e Spring Boot** e gosto de transformar problemas reais da minha cidade em sistemas.
+Antes da tecnologia, trabalhei 2 anos como pizzaiolo, onde aprendi a entregar com qualidade sob pressão.
 
 🎯 **Procurando estágio em desenvolvimento back-end**, presencial em Cajazeiras e região ou remoto.
 
